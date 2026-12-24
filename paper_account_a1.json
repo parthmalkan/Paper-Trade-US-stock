@@ -1,5 +1,5 @@
 {
-  "cash": 82675.0,
+  "cash": 80350.0,
   "positions": {
     "AAPL": {
       "shares": 4.491856,
@@ -22,8 +22,8 @@
       "avg_price": 512.8
     },
     "V": {
-      "shares": 4.073041,
-      "avg_price": 385.6091
+      "shares": 4.722261,
+      "avg_price": 394.1055
     },
     "JPM": {
       "shares": 0.199022,
@@ -78,12 +78,12 @@
       "avg_price": 88.3371
     },
     "BRK-B": {
-      "shares": 1.165719,
-      "avg_price": 543.3053
+      "shares": 1.668222,
+      "avg_price": 556.7201
     },
     "MA": {
-      "shares": 0.429317,
-      "avg_price": 671.49
+      "shares": 0.852333,
+      "avg_price": 678.4382
     },
     "PRU": {
       "shares": 2.274636,
@@ -92,16 +92,36 @@
     "CAH": {
       "shares": 1.103453,
       "avg_price": 259.71
+    },
+    "CME": {
+      "shares": 0.907069,
+      "avg_price": 321.96
+    },
+    "MSI": {
+      "shares": 0.511673,
+      "avg_price": 568.7
+    },
+    "ICE": {
+      "shares": 1.594952,
+      "avg_price": 181.88
+    },
+    "PG": {
+      "shares": 1.643255,
+      "avg_price": 176.49
+    },
+    "DIS": {
+      "shares": 2.099008,
+      "avg_price": 136.27
     }
   },
-  "runs": 214,
-  "invested": 17325.0,
+  "runs": 215,
+  "invested": 19650.0,
   "month": "2026-12",
-  "month_spent": 0.0,
-  "last_trade_utc": "2026-11-04 20:33 UTC",
+  "month_spent": 2325.0,
+  "last_trade_utc": "2026-12-24 19:40 UTC",
   "last_trade_score": 85,
   "day": "2026-12-24",
-  "day_spent": 0.0,
+  "day_spent": 2325.0,
   "snapshots": [
     {
       "date": "2026-10-03",
@@ -142,6 +162,11 @@
       "date": "2026-11-04",
       "value": 100621.5,
       "cash": 82675.0
+    },
+    {
+      "date": "2026-12-24",
+      "value": 100440.45,
+      "cash": 80350.0
     }
   ],
   "hold_since": {
@@ -161,7 +186,12 @@
     "BRK-B": "2026-10-09",
     "MA": "2026-11-04",
     "PRU": "2026-11-04",
-    "CAH": "2026-11-04"
+    "CAH": "2026-11-04",
+    "CME": "2026-12-24",
+    "MSI": "2026-12-24",
+    "ICE": "2026-12-24",
+    "PG": "2026-12-24",
+    "DIS": "2026-12-24"
   },
   "cash_hold": 0
 }
