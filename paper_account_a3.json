@@ -1,5 +1,5 @@
 {
-  "cash": 80350.9,
+  "cash": 78025.9,
   "positions": {
     "MU": {
       "shares": 0.082012,
@@ -14,16 +14,16 @@
       "avg_price": 260.0852
     },
     "PG": {
-      "shares": 0.90131,
-      "avg_price": 149.3334
+      "shares": 1.002088,
+      "avg_price": 152.0645
     },
     "COST": {
       "shares": 0.073158,
       "avg_price": 914.94
     },
     "V": {
-      "shares": 0.363338,
-      "avg_price": 382.872
+      "shares": 0.395193,
+      "avg_price": 388.0742
     },
     "AAPL": {
       "shares": 0.553115,
@@ -50,8 +50,8 @@
       "avg_price": 14.9151
     },
     "SLAB": {
-      "shares": 29.622629,
-      "avg_price": 222.8882
+      "shares": 37.947836,
+      "avg_price": 223.2967
     },
     "WBD": {
       "shares": 3.803251,
@@ -74,8 +74,8 @@
       "avg_price": 270.6345
     },
     "EXPD": {
-      "shares": 0.719476,
-      "avg_price": 195.575
+      "shares": 0.955058,
+      "avg_price": 197.3843
     },
     "FAST": {
       "shares": 1.21531,
@@ -98,8 +98,8 @@
       "avg_price": 435.4468
     },
     "TMO": {
-      "shares": 0.073631,
-      "avg_price": 682.0545
+      "shares": 0.097862,
+      "avg_price": 693.4977
     },
     "VLO": {
       "shares": 0.076347,
@@ -158,8 +158,8 @@
       "avg_price": 36.05
     },
     "BRK-B": {
-      "shares": 0.357897,
-      "avg_price": 549.9666
+      "shares": 0.46081,
+      "avg_price": 558.4249
     },
     "WRB": {
       "shares": 0.218193,
@@ -170,24 +170,24 @@
       "avg_price": 384.1229
     },
     "MA": {
-      "shares": 0.070889,
-      "avg_price": 633.6072
+      "shares": 0.090154,
+      "avg_price": 644.6941
     },
     "KO": {
       "shares": 0.399299,
       "avg_price": 92.5107
     },
     "ADP": {
-      "shares": 0.058139,
-      "avg_price": 285.392
+      "shares": 0.075709,
+      "avg_price": 292.8642
     },
     "LH": {
-      "shares": 0.157068,
-      "avg_price": 374.2056
+      "shares": 0.229208,
+      "avg_price": 376.429
     },
     "CAH": {
-      "shares": 0.231334,
-      "avg_price": 269.6507
+      "shares": 0.351482,
+      "avg_price": 272.7953
     },
     "ECL": {
       "shares": 0.075932,
@@ -206,54 +206,54 @@
       "avg_price": 480.2
     },
     "CTAS": {
-      "shares": 0.07843,
-      "avg_price": 229.1492
+      "shares": 0.110405,
+      "avg_price": 228.9091
     },
     "RSG": {
-      "shares": 0.080228,
-      "avg_price": 246.9066
+      "shares": 0.120188,
+      "avg_price": 247.4164
     },
     "MPLX": {
-      "shares": 1.076302,
+      "shares": 2.152604,
       "avg_price": 59.34
     },
     "MSI": {
-      "shares": 0.06022,
+      "shares": 0.12044,
       "avg_price": 568.7
     },
     "WELL": {
-      "shares": 0.115636,
+      "shares": 0.231272,
       "avg_price": 266.81
     },
     "MTD": {
-      "shares": 0.013545,
+      "shares": 0.02709,
       "avg_price": 1692.52
     },
     "DIS": {
-      "shares": 0.100323,
+      "shares": 0.200646,
       "avg_price": 136.27
     },
     "CME": {
-      "shares": 0.039934,
+      "shares": 0.079868,
       "avg_price": 321.96
     },
     "NDAQ": {
-      "shares": 0.106242,
+      "shares": 0.212484,
       "avg_price": 115.11
     },
     "ICE": {
-      "shares": 0.04538,
+      "shares": 0.09076,
       "avg_price": 181.88
     }
   },
-  "runs": 217,
-  "invested": 19649.1,
+  "runs": 218,
+  "invested": 21974.1,
   "month": "2026-12",
-  "month_spent": 2325.0,
-  "last_trade_utc": "2026-12-24 19:40 UTC",
+  "month_spent": 4650.0,
+  "last_trade_utc": "2026-12-25 23:33 UTC",
   "last_trade_score": 85,
   "day": "2026-12-25",
-  "day_spent": 0.0,
+  "day_spent": 2325.0,
   "snapshots": [
     {
       "date": "2026-10-03",
@@ -299,6 +299,11 @@
       "date": "2026-12-24",
       "value": 100094.39,
       "cash": 80350.9
+    },
+    {
+      "date": "2026-12-25",
+      "value": 100094.39,
+      "cash": 78025.9
     }
   ],
   "hold_since": {
