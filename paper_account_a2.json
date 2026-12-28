@@ -1,5 +1,5 @@
 {
-  "cash": 78025.0,
+  "cash": 75700.0,
   "positions": {
     "MU": {
       "shares": 0.795259,
@@ -34,8 +34,8 @@
       "avg_price": 230.86
     },
     "MRNA": {
-      "shares": 16.821984,
-      "avg_price": 211.7764
+      "shares": 18.472184,
+      "avg_price": 213.835
     },
     "DELL": {
       "shares": 4.197657,
@@ -66,33 +66,37 @@
       "avg_price": 248.4914
     },
     "PAYC": {
-      "shares": 4.583545,
-      "avg_price": 253.6247
+      "shares": 6.141146,
+      "avg_price": 252.3959
     },
     "ZS": {
-      "shares": 2.67777,
-      "avg_price": 289.42
+      "shares": 4.014668,
+      "avg_price": 289.5632
     },
     "EPAM": {
-      "shares": 4.94765,
-      "avg_price": 156.64
+      "shares": 7.408436,
+      "avg_price": 156.9157
     },
     "ACN": {
-      "shares": 3.43285,
-      "avg_price": 225.76
+      "shares": 5.136746,
+      "avg_price": 226.3106
     },
     "PLTR": {
       "shares": 3.723098,
       "avg_price": 208.16
+    },
+    "DOCU": {
+      "shares": 4.828059,
+      "avg_price": 80.26
     }
   },
-  "runs": 218,
-  "invested": 21975.0,
+  "runs": 219,
+  "invested": 24300.0,
   "month": "2026-12",
-  "month_spent": 4650.0,
-  "last_trade_utc": "2026-12-25 23:33 UTC",
+  "month_spent": 6975.0,
+  "last_trade_utc": "2026-12-28 23:31 UTC",
   "last_trade_score": 85,
-  "day": "2026-12-25",
+  "day": "2026-12-28",
   "day_spent": 2325.0,
   "snapshots": [
     {
@@ -144,6 +148,11 @@
       "date": "2026-12-25",
       "value": 97518.84,
       "cash": 78025.0
+    },
+    {
+      "date": "2026-12-28",
+      "value": 97181.88,
+      "cash": 75700.0
     }
   ],
   "hold_since": {
@@ -160,7 +169,8 @@
     "ZS": "2026-12-24",
     "EPAM": "2026-12-24",
     "ACN": "2026-12-24",
-    "PLTR": "2026-12-24"
+    "PLTR": "2026-12-24",
+    "DOCU": "2026-12-28"
   },
   "cash_hold": 0
 }

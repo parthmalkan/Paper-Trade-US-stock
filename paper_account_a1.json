@@ -1,5 +1,5 @@
 {
-  "cash": 78025.0,
+  "cash": 75700.0,
   "positions": {
     "AAPL": {
       "shares": 4.491856,
@@ -22,8 +22,8 @@
       "avg_price": 512.8
     },
     "V": {
-      "shares": 5.371481,
-      "avg_price": 400.5481
+      "shares": 6.021852,
+      "avg_price": 405.5736
     },
     "JPM": {
       "shares": 0.199022,
@@ -78,12 +78,12 @@
       "avg_price": 88.3371
     },
     "BRK-B": {
-      "shares": 2.170725,
-      "avg_price": 563.9241
+      "shares": 2.672944,
+      "avg_price": 568.6713
     },
     "MA": {
-      "shares": 1.275349,
-      "avg_price": 680.7772
+      "shares": 1.69978,
+      "avg_price": 681.085
     },
     "PRU": {
       "shares": 2.274636,
@@ -94,33 +94,33 @@
       "avg_price": 259.71
     },
     "CME": {
-      "shares": 1.814138,
-      "avg_price": 321.96
+      "shares": 2.72227,
+      "avg_price": 321.9266
     },
     "MSI": {
-      "shares": 1.023346,
-      "avg_price": 568.7
+      "shares": 1.534887,
+      "avg_price": 569.0666
     },
     "ICE": {
-      "shares": 3.189904,
-      "avg_price": 181.88
+      "shares": 4.783905,
+      "avg_price": 181.9333
     },
     "PG": {
-      "shares": 3.28651,
-      "avg_price": 176.49
+      "shares": 4.936906,
+      "avg_price": 176.1089
     },
     "DIS": {
-      "shares": 4.198016,
-      "avg_price": 136.27
+      "shares": 6.308338,
+      "avg_price": 135.9455
     }
   },
-  "runs": 218,
-  "invested": 21975.0,
+  "runs": 219,
+  "invested": 24300.0,
   "month": "2026-12",
-  "month_spent": 4650.0,
-  "last_trade_utc": "2026-12-25 23:33 UTC",
+  "month_spent": 6975.0,
+  "last_trade_utc": "2026-12-28 23:31 UTC",
   "last_trade_score": 85,
-  "day": "2026-12-25",
+  "day": "2026-12-28",
   "day_spent": 2325.0,
   "snapshots": [
     {
@@ -172,6 +172,11 @@
       "date": "2026-12-25",
       "value": 100440.45,
       "cash": 78025.0
+    },
+    {
+      "date": "2026-12-28",
+      "value": 100436.64,
+      "cash": 75700.0
     }
   ],
   "hold_since": {
